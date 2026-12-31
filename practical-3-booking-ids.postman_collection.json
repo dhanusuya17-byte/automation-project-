@@ -1,0 +1,72 @@
+{
+  "info": {
+    "_postman_id": "4c93d9aa-6e65-4b6a-9c2c-bc620d87cdd3",
+    "name": "Practical 3 - Retrieve Booking IDs",
+    "description": "Retrieves booking IDs filtered by the specified guest first and last name.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get booking IDs for Mary Ericssson",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/booking?firstname=Mary&lastname=Ericssson",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "booking"
+          ],
+          "query": [
+            {
+              "key": "firstname",
+              "value": "Mary"
+            },
+            {
+              "key": "lastname",
+              "value": "Ericssson"
+            }
+          ]
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status code is 200', function () {",
+              "  pm.response.to.have.status(200);",
+              "});",
+              "",
+              "const bookings = pm.response.json();",
+              "pm.test('Response is an array of booking IDs', function () {",
+              "  pm.expect(bookings).to.be.an('array');",
+              "  bookings.forEach(function (booking) {",
+              "    pm.expect(booking.bookingid).to.be.a('number');",
+              "  });",
+              "});",
+              "",
+              "const bookingIds = bookings.map(function (booking) { return booking.bookingid; });",
+              "console.log('Retrieved booking IDs:', bookingIds);"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://restful-booker.herokuapp.com",
+      "type": "string"
+    }
+  ]
+}

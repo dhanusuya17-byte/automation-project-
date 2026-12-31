@@ -1,0 +1,2 @@
+Generated booking ID: 798
+Retrieved booking IDs: [798]

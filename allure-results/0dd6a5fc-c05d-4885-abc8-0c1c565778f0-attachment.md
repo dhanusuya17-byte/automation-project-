@@ -1,0 +1,31 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: test-2.spec.ts >> test
+- Location: tests\test-2.spec.ts:3:1
+
+# Error details
+
+```
+Error: browserType.launch: Target page, context or browser has been closed
+Browser logs:
+
+<launching> C:\Users\DHANUSUYA\AppData\Local\ms-playwright\webkit-2405\Playwright.exe --inspector-pipe --disable-accelerated-compositing --headless --no-startup-window
+<launched> pid=4924
+Call log:
+  - <launching> C:\Users\DHANUSUYA\AppData\Local\ms-playwright\webkit-2405\Playwright.exe --inspector-pipe --disable-accelerated-compositing --headless --no-startup-window
+  - <launched> pid=4924
+  - [pid=4924] <gracefully close start>
+  - [pid=4924] <kill>
+  - [pid=4924] <will force kill>
+  - [pid=4924] <process did exit: exitCode=3236495362, signal=null>
+  - [pid=4924] starting temporary directories cleanup
+  - [pid=4924] finished temporary directories cleanup
+  - [pid=4924] <gracefully close end>
+
+```

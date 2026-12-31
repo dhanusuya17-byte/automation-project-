@@ -1,0 +1,2 @@
+Generated booking ID: 952
+Retrieved booking IDs: [952]

@@ -1,0 +1,8 @@
+Generated student data: {
+  "firstName": "Mandy",
+  "lastName": "Stoltenberg",
+  "email": "Rosendo67@yahoo.com",
+  "mobile": "8373714726",
+  "dateOfBirth": "12 Dec 2001",
+  "confirmationDateOfBirth": "12 December,2001"
+}

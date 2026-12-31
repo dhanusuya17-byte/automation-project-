@@ -1,0 +1,2 @@
+Generated booking ID: 575
+Retrieved booking IDs: [575]

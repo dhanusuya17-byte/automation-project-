@@ -1,0 +1,2 @@
+Generated booking ID: 3573
+Retrieved booking IDs: [3573]

@@ -1,0 +1,8 @@
+Generated student data: {
+  "firstName": "Michele",
+  "lastName": "Mosciski",
+  "email": "Oral.Bergstrom@gmail.com",
+  "mobile": "7280368953",
+  "dateOfBirth": "24 Apr 2002",
+  "confirmationDateOfBirth": "24 April,2002"
+}

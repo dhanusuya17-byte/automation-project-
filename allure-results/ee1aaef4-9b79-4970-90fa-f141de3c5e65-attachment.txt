@@ -1,0 +1,8 @@
+Generated student data: {
+  "firstName": "Baby",
+  "lastName": "Macejkovic",
+  "email": "Wesley.Goodwin11@yahoo.com",
+  "mobile": "4012051465",
+  "dateOfBirth": "12 Oct 2002",
+  "confirmationDateOfBirth": "12 October,2002"
+}

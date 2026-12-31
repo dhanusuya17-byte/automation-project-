@@ -1,0 +1,8 @@
+Generated student data: {
+  "firstName": "Cory",
+  "lastName": "Veum",
+  "email": "Adriana.Armstrong@hotmail.com",
+  "mobile": "0174803241",
+  "dateOfBirth": "05 Jun 2003",
+  "confirmationDateOfBirth": "5 June,2003"
+}

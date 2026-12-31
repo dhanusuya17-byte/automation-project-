@@ -1,0 +1,2 @@
+Generated booking ID: 3231
+Retrieved booking IDs: [3231]
